@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calllawya - Legal Access For Everyone</title>
+ <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="Lg.svg" alt="Calllawya" class="logo">
+
+        </a>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="about.html">About</a>
+            <a href="#contact" class="cta-button">Get Started</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1> Verified Legal Access For <span class="highlight">Everyone</span></h1>
+                <p>Democratizing Africa's legal system. Connect with qualified lawyers and legal advisors instantly, regardless of your background or income. Justice shouldn't be a privilege.</p>
+                <div class="hero-buttons">
+                    <button class="primary-btn" onclick="alert('Connect with a lawyer feature coming soon!')">Find a Lawyer</button>
+                    <button class="secondary-btn" onclick="alert('Learn more about our mission')">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <div class="phone-content">
+                        <div class="phone-icon">⚖️</div>
+                        <h3>Instant Legal Help</h3>
+                        <p>Connect with verified lawyers in minutes, not days. Get the legal support you deserve.</p>
+                    </div>
+                </div>
+                <div class="phone-mockup">
+                <div class="phone-content">
+                        <img src="images/image 2.jpg" alt="" class="hero-image">
+                      
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2>Why Choose Calllawya?</h2>
+            <p>We're breaking down barriers to make legal representation accessible, affordable, and efficient for all Africans.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <h3>Verified Lawyers</h3>
+                <p>Access a network of qualified, vetted legal professionals across Africa, ready to assist with your legal needs.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>Affordable Pricing</h3>
+                <p>Transparent, fair pricing that makes legal services accessible to everyone, regardless of socio-economic status.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Instant Connection</h3>
+                <p>Get connected to a lawyer within minutes through our platform. No more waiting days for legal consultation.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Secure Platform</h3>
+                <p>Your legal matters are confidential. We use industry-standard security to protect your information.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>Mobile Friendly</h3>
+                <p>Access legal help anytime, anywhere through our mobile-optimized platform. Justice on the go.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Specialized Expertise</h3>
+                <p>Find lawyers with specific expertise in your legal area, from property law to family matters.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+        <div class="section-header">
+            <h2>How Calllawya Works</h2>
+            <p>Getting legal help has never been easier. Three simple steps to connect with the right lawyer.</p>
+        </div>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Describe Your Issue</h3>
+                <p>Tell us about your legal matter through our simple online form. No legal jargon required.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Get Matched</h3>
+                <p>Our platform matches you with qualified lawyers who specialize in your specific legal need.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Connect & Resolve</h3>
+                <p>Connect with your lawyer via call, video, or chat. Get the legal representation you deserve.</p>
+            </div>
+        </div>
+    </section>
+        <section class="final-cta">
+        <div class="cta-box">
+            <h2>Ready to Access Justice?</h2>
+            <p>Join thousands of Africans who have found affordable, accessible legal help through Calllawya. Your legal rights matter.</p>
+            <button class="primary-btn" onclick="alert('Registration opening soon!')">Join Waitlist Today</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Calllawya. Democratizing Legal Access in Africa.</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Making justice accessible to all, regardless of socio-economic class.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to header
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                header.style.borderBottom = '1px solid rgba(0, 102, 255, 0.4)';
+            } else {
+                header.style.borderBottom = '1px solid rgba(0, 102, 255, 0.2)';
+            }
+            
+            lastScroll = currentScroll;
+        });
+    </script>
+</body>
+</html>
+
